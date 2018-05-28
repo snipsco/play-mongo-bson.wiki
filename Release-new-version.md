@@ -1,3 +1,8 @@
+# Prerequisites
+
+- Sonatype account
+- gpg credentials to sign artifacts
+
 # Build and publish
 
 ```
@@ -10,3 +15,7 @@ bin/activator release
 # Validate new version on Sonatype
 
 https://oss.sonatype.org/#welcome
+
+- staging repositories
+- select aisnips repository
+- click close + add message
