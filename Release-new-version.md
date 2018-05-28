@@ -1,4 +1,4 @@
-#Build and publish
+# Build and publish
 
 ```
 export SONATYPE_USERNAME=...
@@ -7,6 +7,6 @@ cd lib
 bin/activator release
 ```
 
-#Validate new version on Sonatype
+# Validate new version on Sonatype
 
 https://oss.sonatype.org/#welcome
