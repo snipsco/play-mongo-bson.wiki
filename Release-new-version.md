@@ -19,3 +19,4 @@ https://oss.sonatype.org/#welcome
 - staging repositories
 - select aisnips repository
 - click close + add message
+- click release + add message
